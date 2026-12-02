@@ -1,5 +1,5 @@
 ---
-title: Welcome to my blog! <h1>
-Name: <h2>
-Sibusiso Dlamini
+title: Welcome to my blog!
 ---
+
+Name: Sibusiso Dlamini <H2>
